@@ -23,8 +23,6 @@
 :if ([:len [find name="geodatatool.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geodatatool.com" }
 :if ([:len [find name="geoip.cc"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoip.cc" }
 :if ([:len [find name="geoip.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoip.com" }
-:if ([:len [find name="geoip.nekudo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoip.nekudo.com" }
-:if ([:len [find name="geoip.noc.gov.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoip.noc.gov.ru" }
 :if ([:len [find name="geoip.online"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoip.online" }
 :if ([:len [find name="geoip.pw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoip.pw" }
 :if ([:len [find name="geoiplookup.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoiplookup.io" }
@@ -35,6 +33,7 @@
 :if ([:len [find name="geojs.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geojs.io" }
 :if ([:len [find name="geolocation-db.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geolocation-db.com" }
 :if ([:len [find name="geolocation.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geolocation.com" }
+:if ([:len [find name="geomyip.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geomyip.com" }
 :if ([:len [find name="geoplugin.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoplugin.com" }
 :if ([:len [find name="geoplugin.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="geoplugin.net" }
 :if ([:len [find name="get-ipv4.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="get-ipv4.com" }
@@ -151,3 +150,4 @@
 :if ([:len [find name="ip-db.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="ip-db.com" }
 :if ([:len [find name="ip-info.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="ip-info.app" }
 :if ([:len [find name="ip-info.be"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="ip-info.be" }
+:if ([:len [find name="ip-info.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" match-subdomain=yes type=FWD name="ip-info.com" }

@@ -1,11 +1,20 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="ip.hetzner.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.hetzner.com" }
+:if ([:len [find name="ip.ipb.to"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.ipb.to" }
+:if ([:len [find name="ip.ipyard.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.ipyard.com" }
+:if ([:len [find name="ip.is.cc"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.is.cc" }
+:if ([:len [find name="ip.istatmenus.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.istatmenus.app" }
+:if ([:len [find name="ip.itqot.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.itqot.ru" }
+:if ([:len [find name="ip.kutool.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.kutool.com" }
 :if ([:len [find name="ip.lafibre.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.lafibre.info" }
 :if ([:len [find name="ip.liquidweb.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.liquidweb.com" }
+:if ([:len [find name="ip.mail.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.mail.ru" }
 :if ([:len [find name="ip.mdosch.de"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.mdosch.de" }
 :if ([:len [find name="ip.mihana.me"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.mihana.me" }
 :if ([:len [find name="ip.net.coffee"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.net.coffee" }
+:if ([:len [find name="ip.nic.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.nic.ru" }
 :if ([:len [find name="ip.niqu.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.niqu.net" }
 :if ([:len [find name="ip.plyz.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.plyz.net" }
 :if ([:len [find name="ip.qqday.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.qqday.com" }
@@ -13,6 +22,7 @@
 :if ([:len [find name="ip.spacecom.cc"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.spacecom.cc" }
 :if ([:len [find name="ip.taobao.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.taobao.com" }
 :if ([:len [find name="ip.telecom24.link"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.telecom24.link" }
+:if ([:len [find name="ip.teoh.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.teoh.io" }
 :if ([:len [find name="ip.v4.ro.co"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.v4.ro.co" }
 :if ([:len [find name="ip.xen.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.xen.tw" }
 :if ([:len [find name="ip1.dynupdate.no-ip.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip1.dynupdate.no-ip.com" }
@@ -22,16 +32,22 @@
 :if ([:len [find name="ip6.8n1.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip6.8n1.org" }
 :if ([:len [find name="ip6.anysrc.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip6.anysrc.net" }
 :if ([:len [find name="ip6.istatmenus.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip6.istatmenus.app" }
+:if ([:len [find name="ipgeo.vercel.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipgeo.vercel.app" }
 :if ([:len [find name="ipv4-check-perf.radar.cloudflare.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4-check-perf.radar.cloudflare.com" }
+:if ([:len [find name="ipv4-internet.yandex.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4-internet.yandex.net" }
 :if ([:len [find name="ipv4-ip.api.skk.moe"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4-ip.api.skk.moe" }
 :if ([:len [find name="ipv4.ddnspod.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.ddnspod.com" }
 :if ([:len [find name="ipv4.duiadns.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.duiadns.net" }
+:if ([:len [find name="ipv4.internet.yandex.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.internet.yandex.net" }
 :if ([:len [find name="ipv4.mudgee.host"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.mudgee.host" }
 :if ([:len [find name="ipv4.nsupdate.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.nsupdate.info" }
 :if ([:len [find name="ipv4.nsx.de"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.nsx.de" }
 :if ([:len [find name="ipv4.whatismyip.akamai.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv4.whatismyip.akamai.com" }
 :if ([:len [find name="ipv6-check-perf.radar.cloudflare.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6-check-perf.radar.cloudflare.com" }
+:if ([:len [find name="ipv6-internet.yandex.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6-internet.yandex.net" }
+:if ([:len [find name="ipv6-ip.hetzner.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6-ip.hetzner.com" }
 :if ([:len [find name="ipv6.ddnspod.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6.ddnspod.com" }
+:if ([:len [find name="ipv6.internet.yandex.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6.internet.yandex.net" }
 :if ([:len [find name="ipv6.mudgee.host"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6.mudgee.host" }
 :if ([:len [find name="ipv6.nsupdate.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6.nsupdate.info" }
 :if ([:len [find name="ipv6.nsx.de"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ipv6.nsx.de" }
@@ -45,6 +61,7 @@
 :if ([:len [find name="myip.omidx.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="myip.omidx.org" }
 :if ([:len [find name="myip.serverplus.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="myip.serverplus.tw" }
 :if ([:len [find name="myip.telespex.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="myip.telespex.com" }
+:if ([:len [find name="v6ip.mail.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="v6ip.mail.ru" }
 :if ([:len [find name="whatismyip.akamai.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="whatismyip.akamai.com" }
 :if ([:len [find name="whatismyip.unc.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="whatismyip.unc.edu" }
 :if ([:len [find name="whatsmyip.mw-rmm.barracudamsp.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="whatsmyip.mw-rmm.barracudamsp.com" }
