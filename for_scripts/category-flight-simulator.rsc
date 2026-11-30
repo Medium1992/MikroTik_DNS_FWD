@@ -12,6 +12,7 @@
 :if ([:len [find name="digitalcombatsimulator.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="digitalcombatsimulator.com" }
 :if ([:len [find name="fenixsim.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="fenixsim.com" }
 :if ([:len [find name="flight1.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="flight1.com" }
+:if ([:len [find name="flightfactor.aero"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="flightfactor.aero" }
 :if ([:len [find name="flightsim.to"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="flightsim.to" }
 :if ([:len [find name="flightsimlabs.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="flightsimlabs.com" }
 :if ([:len [find name="flightsimulator.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="flightsimulator.com" }
@@ -71,6 +72,7 @@
 :if ([:len [find name="virtualisoftware.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="virtualisoftware.com" }
 :if ([:len [find name="x-plane.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="x-plane.com" }
 :if ([:len [find name="x-plane.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="x-plane.org" }
+:if ([:len [find name="x-updater.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="x-updater.com" }
 :if ([:len [find name="xenviro.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="xenviro.net" }
 :if ([:len [find name="xpilot-project.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" match-subdomain=yes type=FWD name="xpilot-project.org" }
 :if ([:len [find name="flightsimulator.azureedge.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-flight-simulator" type=FWD name="flightsimulator.azureedge.net" }
