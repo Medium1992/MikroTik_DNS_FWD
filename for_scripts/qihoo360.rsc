@@ -8,6 +8,7 @@
 :if ([:len [find name="360.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360.net" }
 :if ([:len [find name="360chou.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360chou.com" }
 :if ([:len [find name="360daikuan.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360daikuan.com" }
+:if ([:len [find name="360dlcdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360dlcdn.com" }
 :if ([:len [find name="360huzhubao.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360huzhubao.com" }
 :if ([:len [find name="360jie.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360jie.com" }
 :if ([:len [find name="360jinrong.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360jinrong.net" }
@@ -18,6 +19,7 @@
 :if ([:len [find name="360safe.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360safe.com" }
 :if ([:len [find name="360scdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360scdn.com" }
 :if ([:len [find name="360shouji.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360shouji.com" }
+:if ([:len [find name="360shuke.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360shuke.com" }
 :if ([:len [find name="360so.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360so.com" }
 :if ([:len [find name="360sou.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360sou.com" }
 :if ([:len [find name="360sou.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="360sou.net" }
@@ -31,6 +33,7 @@
 :if ([:len [find name="anquanke.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="anquanke.com" }
 :if ([:len [find name="appjiagu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="appjiagu.com" }
 :if ([:len [find name="baomitu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="baomitu.com" }
+:if ([:len [find name="dhrest.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="dhrest.com" }
 :if ([:len [find name="fenxi.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="fenxi.com" }
 :if ([:len [find name="haoso.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="haoso.com" }
 :if ([:len [find name="haosou.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="haosou.com" }
@@ -57,6 +60,8 @@
 :if ([:len [find name="qhres2.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qhres2.com" }
 :if ([:len [find name="qhstatic.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qhstatic.com" }
 :if ([:len [find name="qhupdate.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qhupdate.com" }
+:if ([:len [find name="qifu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qifu.com" }
+:if ([:len [find name="qifu.tech"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qifu.tech" }
 :if ([:len [find name="qihoo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qihoo.com" }
 :if ([:len [find name="qihoo.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qihoo.net" }
 :if ([:len [find name="qihucdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="qihoo360" match-subdomain=yes type=FWD name="qihucdn.com" }

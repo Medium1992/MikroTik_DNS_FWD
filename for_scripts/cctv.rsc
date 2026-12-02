@@ -7,6 +7,7 @@
 :if ([:len [find name="cctvpic.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="cctvpic.com" }
 :if ([:len [find name="chinalive.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="chinalive.com" }
 :if ([:len [find name="chinaott.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="chinaott.com" }
+:if ([:len [find name="cmgadx.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="cmgadx.com" }
 :if ([:len [find name="icntvcdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="icntvcdn.com" }
 :if ([:len [find name="ipanda.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="ipanda.com" }
 :if ([:len [find name="ipanda.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="cctv" match-subdomain=yes type=FWD name="ipanda.net" }

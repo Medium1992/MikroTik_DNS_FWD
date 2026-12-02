@@ -52,6 +52,7 @@
 :if ([:len [find name="linliyz.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="linliyz.com" }
 :if ([:len [find name="mamayz.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="mamayz.com" }
 :if ([:len [find name="mumbuy365.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="mumbuy365.com" }
+:if ([:len [find name="mykuaidi.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="mykuaidi.com" }
 :if ([:len [find name="nellit.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="nellit.info" }
 :if ([:len [find name="nellit.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="nellit.net" }
 :if ([:len [find name="nellit.xyz"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-logistics-cn" match-subdomain=yes type=FWD name="nellit.xyz" }

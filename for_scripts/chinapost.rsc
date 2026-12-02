@@ -8,3 +8,4 @@
 :if ([:len [find name="psbc.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="chinapost" match-subdomain=yes type=FWD name="psbc.com" }
 :if ([:len [find name="ule.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="chinapost" match-subdomain=yes type=FWD name="ule.com" }
 :if ([:len [find name="ulecdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="chinapost" match-subdomain=yes type=FWD name="ulecdn.com" }
+:if ([:len [find name="youcash.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="chinapost" match-subdomain=yes type=FWD name="youcash.com" }
