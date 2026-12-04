@@ -1,18 +1,6 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
-:if ([:len [find name="xn--fpcrj9c3d"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--fpcrj9c3d" }
-:if ([:len [find name="xn--fzc2c9e2c"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--fzc2c9e2c" }
-:if ([:len [find name="xn--fzys8d69uvgm"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--fzys8d69uvgm" }
-:if ([:len [find name="xn--gecrj9c"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--gecrj9c" }
-:if ([:len [find name="xn--h2breg3eve"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--h2breg3eve" }
-:if ([:len [find name="xn--h2brj9c"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--h2brj9c" }
-:if ([:len [find name="xn--h2brj9c8c"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--h2brj9c8c" }
-:if ([:len [find name="xn--j1amh"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--j1amh" }
-:if ([:len [find name="xn--jlq480n2rg"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--jlq480n2rg" }
-:if ([:len [find name="xn--kcrx77d1x4a"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--kcrx77d1x4a" }
-:if ([:len [find name="xn--kprw13d"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--kprw13d" }
-:if ([:len [find name="xn--kpry57d"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--kpry57d" }
 :if ([:len [find name="xn--l1acc"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--l1acc" }
 :if ([:len [find name="xn--lgbbat1ad8j"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--lgbbat1ad8j" }
 :if ([:len [find name="xn--mgb2ddes"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-!cn" match-subdomain=yes type=FWD name="xn--mgb2ddes" }

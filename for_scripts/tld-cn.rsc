@@ -15,7 +15,6 @@
 :if ([:len [find name="tmall"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="tmall" }
 :if ([:len [find name="unicom"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="unicom" }
 :if ([:len [find name="weibo"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="weibo" }
-:if ([:len [find name="xihuan"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="xihuan" }
 :if ([:len [find name="xn--1qqw23a"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="xn--1qqw23a" }
 :if ([:len [find name="xn--3bst00m"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="xn--3bst00m" }
 :if ([:len [find name="xn--3ds443g"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tld-cn" match-subdomain=yes type=FWD name="xn--3ds443g" }
