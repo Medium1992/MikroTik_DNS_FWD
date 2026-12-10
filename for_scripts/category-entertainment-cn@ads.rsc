@@ -1,10 +1,13 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="ad-cdn.qingting.fm"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="ad-cdn.qingting.fm" }
+:if ([:len [find name="ad.qingting.fm"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="ad.qingting.fm" }
 :if ([:len [find name="ad.tencentmusic.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="ad.tencentmusic.com" }
 :if ([:len [find name="adbehavior.ximalaya.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="adbehavior.ximalaya.com" }
 :if ([:len [find name="adbkwai.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="adbkwai.com" }
 :if ([:len [find name="adkwai.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="adkwai.com" }
+:if ([:len [find name="adlaunch.qingting.fm"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="adlaunch.qingting.fm" }
 :if ([:len [find name="ads.service.kugou.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="ads.service.kugou.com" }
 :if ([:len [find name="adse.wsa.ximalaya.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="adse.wsa.ximalaya.com" }
 :if ([:len [find name="adse.ximalaya.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-entertainment-cn@ads" match-subdomain=yes type=FWD name="adse.ximalaya.com" }

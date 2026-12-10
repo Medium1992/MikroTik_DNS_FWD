@@ -36,10 +36,6 @@
 :if ([:len [find name="pool.ntp.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" match-subdomain=yes type=FWD name="pool.ntp.org" }
 :if ([:len [find name="s2csntp.miz.nao.ac.jp"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" match-subdomain=yes type=FWD name="s2csntp.miz.nao.ac.jp" }
 :if ([:len [find name="izattime.qcomgeo2.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="izattime.qcomgeo2.com" }
-:if ([:len [find name="ntp-b.nist.gov"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp-b.nist.gov" }
-:if ([:len [find name="ntp-c.colorado.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp-c.colorado.edu" }
-:if ([:len [find name="ntp-d.nist.gov"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp-d.nist.gov" }
-:if ([:len [find name="ntp-wwv.nist.gov"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp-wwv.nist.gov" }
 :if ([:len [find name="ntp.aliyun.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp.aliyun.com" }
 :if ([:len [find name="ntp.tencent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp.tencent.com" }
 :if ([:len [find name="ntp.time.nl"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ntp.time.nl" }
@@ -92,6 +88,7 @@
 :if ([:len [find name="time.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time.google.com" }
 :if ([:len [find name="time.izatcloud.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time.izatcloud.net" }
 :if ([:len [find name="time.nist.gov"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time.nist.gov" }
+:if ([:len [find name="time.smg.gov.mo"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time.smg.gov.mo" }
 :if ([:len [find name="time.windows.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time.windows.com" }
 :if ([:len [find name="time.xtracloud.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time.xtracloud.net" }
 :if ([:len [find name="time1.facebook.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time1.facebook.com" }
@@ -103,9 +100,5 @@
 :if ([:len [find name="time4.facebook.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time4.facebook.com" }
 :if ([:len [find name="time4.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time4.google.com" }
 :if ([:len [find name="time5.facebook.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="time5.facebook.com" }
-:if ([:len [find name="ut1-time.colorado.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ut1-time.colorado.edu" }
 :if ([:len [find name="ut1-wwv.nist.gov"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="ut1-wwv.nist.gov" }
-:if ([:len [find name="utcnist.colorado.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="utcnist.colorado.edu" }
-:if ([:len [find name="utcnist2.colorado.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="utcnist2.colorado.edu" }
-:if ([:len [find name="utcnist3.colorado.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="utcnist3.colorado.edu" }
 :if ([:len [find name="xtratime.qcomgeo2.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ntp" type=FWD name="xtratime.qcomgeo2.com" }
