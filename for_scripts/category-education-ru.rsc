@@ -20,4 +20,5 @@
 :if ([:len [find name="sgo41.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="sgo41.ru" }
 :if ([:len [find name="sgoedu74.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="sgoedu74.ru" }
 :if ([:len [find name="tak-pravilno.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="tak-pravilno.com" }
+:if ([:len [find name="tomyo.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="tomyo.app" }
 :if ([:len [find name="ulyanovsk-sgo-cit73.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="ulyanovsk-sgo-cit73.ru" }

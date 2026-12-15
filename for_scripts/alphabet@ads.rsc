@@ -24,6 +24,7 @@
 :if ([:len [find name="app-measurement.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="app-measurement.com" }
 :if ([:len [find name="doubleclick-cn.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="doubleclick-cn.net" }
 :if ([:len [find name="doubleclick.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="doubleclick.com" }
+:if ([:len [find name="doubleclick.ne.jp"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="doubleclick.ne.jp" }
 :if ([:len [find name="doubleclick.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="doubleclick.net" }
 :if ([:len [find name="fcmatch.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="fcmatch.google.com" }
 :if ([:len [find name="google-analytics-cn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alphabet@ads" match-subdomain=yes type=FWD name="google-analytics-cn.com" }

@@ -24,7 +24,6 @@
 :if ([:len [find name="123957.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="123957.com" }
 :if ([:len [find name="123pan.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="123pan.com" }
 :if ([:len [find name="123panpay.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="123panpay.com" }
-:if ([:len [find name="alicloudccp.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="alicloudccp.com" }
 :if ([:len [find name="alipan.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="alipan.com" }
 :if ([:len [find name="aliyundrive.cloud"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="aliyundrive.cloud" }
 :if ([:len [find name="aliyundrive.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-netdisk-cn" match-subdomain=yes type=FWD name="aliyundrive.com" }

@@ -10,6 +10,7 @@
 :if ([:len [find name="gerwin.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="gerwin.io" }
 :if ([:len [find name="giga.chat"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="giga.chat" }
 :if ([:len [find name="gptunnel.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="gptunnel.ru" }
+:if ([:len [find name="kvantora.ai"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="kvantora.ai" }
 :if ([:len [find name="polza.ai"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="polza.ai" }
 :if ([:len [find name="robotext.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="robotext.io" }
 :if ([:len [find name="rugpt.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ai-ru" match-subdomain=yes type=FWD name="rugpt.io" }

@@ -61,6 +61,7 @@
 :if ([:len [find name="myip.omidx.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="myip.omidx.org" }
 :if ([:len [find name="myip.serverplus.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="myip.serverplus.tw" }
 :if ([:len [find name="myip.telespex.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="myip.telespex.com" }
+:if ([:len [find name="stat.ripe.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="stat.ripe.net" }
 :if ([:len [find name="v6ip.mail.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="v6ip.mail.ru" }
 :if ([:len [find name="whatismyip.akamai.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="whatismyip.akamai.com" }
 :if ([:len [find name="whatismyip.unc.edu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="whatismyip.unc.edu" }

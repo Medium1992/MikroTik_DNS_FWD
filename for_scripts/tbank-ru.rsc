@@ -71,6 +71,7 @@
 :if ([:len [find name="t-j.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-j.ru" }
 :if ([:len [find name="t-ofp.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-ofp.ru" }
 :if ([:len [find name="t-pulse.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-pulse.ru" }
+:if ([:len [find name="t-static-wv.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-static-wv.ru" }
 :if ([:len [find name="t-static.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-static.ru" }
 :if ([:len [find name="t-stekovka.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-stekovka.ru" }
 :if ([:len [find name="t-tech.dev"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-tech.dev" }
@@ -80,6 +81,7 @@
 :if ([:len [find name="t-tolk.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t-tolk.ru" }
 :if ([:len [find name="t.finance"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="t.finance" }
 :if ([:len [find name="tb-esim.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tb-esim.ru" }
+:if ([:len [find name="tb.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tb.ru" }
 :if ([:len [find name="tbank-online.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tbank-online.com" }
 :if ([:len [find name="tbank.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tbank.ru" }
 :if ([:len [find name="tconf.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tconf.ru" }

@@ -43,6 +43,5 @@
 :if ([:len [find name="httpdnsmultiapivip.meituan.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-httpdns-cn@ads" match-subdomain=yes type=FWD name="httpdnsmultiapivip.meituan.com" }
 :if ([:len [find name="httpdnsvip.meituan.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-httpdns-cn@ads" match-subdomain=yes type=FWD name="httpdnsvip.meituan.com" }
 :if ([:len [find name="httpsdns.baidu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-httpdns-cn@ads" match-subdomain=yes type=FWD name="httpsdns.baidu.com" }
-:if ([:len [find name="kuaishou.httpdns.pro"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-httpdns-cn@ads" match-subdomain=yes type=FWD name="kuaishou.httpdns.pro" }
 :if ([:len [find name="lofter.httpdns.c.163.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-httpdns-cn@ads" match-subdomain=yes type=FWD name="lofter.httpdns.c.163.com" }
 :if ([:len [find name="music.httpdns.c.163.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-httpdns-cn@ads" match-subdomain=yes type=FWD name="music.httpdns.c.163.com" }

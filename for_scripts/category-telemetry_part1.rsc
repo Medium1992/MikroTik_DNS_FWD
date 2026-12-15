@@ -82,6 +82,7 @@
 :if ([:len [find name="engagement-static.eu.amplitude.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="engagement-static.eu.amplitude.com" }
 :if ([:len [find name="extlog.snssdk.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="extlog.snssdk.com" }
 :if ([:len [find name="fclog.baidu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="fclog.baidu.com" }
+:if ([:len [find name="flurry.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="flurry.com" }
 :if ([:len [find name="gs.amplitude.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="gs.amplitude.com" }
 :if ([:len [find name="gs.eu.amplitude.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="gs.eu.amplitude.com" }
 :if ([:len [find name="h-adashx.ut.ele.me"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="h-adashx.ut.ele.me" }
@@ -150,4 +151,3 @@
 :if ([:len [find name="tpstelemetry.tencent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="tpstelemetry.tencent.com" }
 :if ([:len [find name="trace.qq.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="trace.qq.com" }
 :if ([:len [find name="trackingprd.hwwt8.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="trackingprd.hwwt8.com" }
-:if ([:len [find name="trackserver.shuxinyc.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry" match-subdomain=yes type=FWD name="trackserver.shuxinyc.com" }
