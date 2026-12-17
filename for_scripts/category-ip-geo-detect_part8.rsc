@@ -118,6 +118,7 @@
 :if ([:len [find name="2ip.kamensky-lab.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="2ip.kamensky-lab.ru" }
 :if ([:len [find name="2ip.telecom24.link"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="2ip.telecom24.link" }
 :if ([:len [find name="am.i.mullvad.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="am.i.mullvad.net" }
+:if ([:len [find name="api.beacondb.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="api.beacondb.net" }
 :if ([:len [find name="check.torproject.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="check.torproject.org" }
 :if ([:len [find name="checkip.amazonaws.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="checkip.amazonaws.com" }
 :if ([:len [find name="checkip.dns.he.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="checkip.dns.he.net" }
@@ -150,4 +151,3 @@
 :if ([:len [find name="ip.cnlcp.top"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.cnlcp.top" }
 :if ([:len [find name="ip.comss.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.comss.net" }
 :if ([:len [find name="ip.dnsexit.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.dnsexit.com" }
-:if ([:len [find name="ip.futurelink.ink"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ip-geo-detect" type=FWD name="ip.futurelink.ink" }
