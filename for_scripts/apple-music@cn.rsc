@@ -1,6 +1,7 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="amp-api-edge.media.apple.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="apple-music@cn" type=FWD name="amp-api-edge.media.apple.com" }
 :if ([:len [find name="amp-api-edge.music.apple.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="apple-music@cn" type=FWD name="amp-api-edge.music.apple.com" }
 :if ([:len [find name="amp-api.music.apple.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="apple-music@cn" type=FWD name="amp-api.music.apple.com" }
 :if ([:len [find name="js-cdn.music.apple.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="apple-music@cn" type=FWD name="js-cdn.music.apple.com" }
