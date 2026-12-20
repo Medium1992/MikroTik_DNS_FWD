@@ -8,9 +8,14 @@
 :if ([:len [find name="skills.sh"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="skills.sh" }
 :if ([:len [find name="static.fun"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="static.fun" }
 :if ([:len [find name="title.sh"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="title.sh" }
+:if ([:len [find name="turborepo.dev"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="turborepo.dev" }
 :if ([:len [find name="turborepo.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="turborepo.org" }
+:if ([:len [find name="v0.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="v0.app" }
+:if ([:len [find name="v0.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="v0.com" }
 :if ([:len [find name="vercel-dns.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel-dns.com" }
+:if ([:len [find name="vercel-insights.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel-insights.com" }
 :if ([:len [find name="vercel-status.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel-status.com" }
+:if ([:len [find name="vercel-storage.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel-storage.com" }
 :if ([:len [find name="vercel.app"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel.app" }
 :if ([:len [find name="vercel.blog"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel.blog" }
 :if ([:len [find name="vercel.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="vercel" match-subdomain=yes type=FWD name="vercel.com" }
