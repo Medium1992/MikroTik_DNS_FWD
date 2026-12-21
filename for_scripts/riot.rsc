@@ -1,8 +1,13 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="arcane.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="arcane.com" }
+:if ([:len [find name="bandletale.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="bandletale.com" }
 :if ([:len [find name="championshipseriesleague.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="championshipseriesleague.com" }
+:if ([:len [find name="competetft.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="competetft.com" }
 :if ([:len [find name="convrgencegame.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="convrgencegame.com" }
+:if ([:len [find name="emea-competitiveops.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="emea-competitiveops.com" }
+:if ([:len [find name="hextechmayhem.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="hextechmayhem.com" }
 :if ([:len [find name="historyofdota.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="historyofdota.com" }
 :if ([:len [find name="historyofdota.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="historyofdota.net" }
 :if ([:len [find name="historyofdota.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="historyofdota.org" }
@@ -26,25 +31,41 @@
 :if ([:len [find name="lolstatic.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="lolstatic.com" }
 :if ([:len [find name="lolusercontent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="lolusercontent.com" }
 :if ([:len [find name="molesports.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="molesports.com" }
+:if ([:len [find name="playriftbound.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="playriftbound.com" }
+:if ([:len [find name="playruneterra.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="playruneterra.com" }
 :if ([:len [find name="playvalorant.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="playvalorant.com" }
 :if ([:len [find name="pvp.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="pvp.net" }
 :if ([:len [find name="pvp.tv"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="pvp.tv" }
+:if ([:len [find name="rdatasrv.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="rdatasrv.net" }
+:if ([:len [find name="rgmerch.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="rgmerch.io" }
 :if ([:len [find name="rgpub.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="rgpub.io" }
 :if ([:len [find name="riot-games.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riot-games.com" }
 :if ([:len [find name="riot.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riot.com" }
 :if ([:len [find name="riot.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riot.net" }
+:if ([:len [find name="riotcdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotcdn.com" }
 :if ([:len [find name="riotcdn.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotcdn.net" }
+:if ([:len [find name="riotesports.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotesports.com" }
+:if ([:len [find name="riotesportsdata.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotesportsdata.com" }
 :if ([:len [find name="riotforgegames.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotforgegames.com" }
 :if ([:len [find name="riotgames.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotgames.com" }
 :if ([:len [find name="riotgames.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotgames.info" }
+:if ([:len [find name="riotgames.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotgames.io" }
 :if ([:len [find name="riotgames.jp"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotgames.jp" }
 :if ([:len [find name="riotgames.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotgames.net" }
 :if ([:len [find name="riotgames.tv"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotgames.tv" }
 :if ([:len [find name="riotpin.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotpin.com" }
 :if ([:len [find name="riotpoints.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotpoints.com" }
+:if ([:len [find name="riotsports.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="riotsports.com" }
 :if ([:len [find name="rstatic.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="rstatic.net" }
 :if ([:len [find name="ruinedking.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="ruinedking.com" }
+:if ([:len [find name="songofnunu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="songofnunu.com" }
 :if ([:len [find name="supremacy.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="supremacy.com" }
 :if ([:len [find name="supremacy.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="supremacy.net" }
+:if ([:len [find name="teamfighttactics.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="teamfighttactics.com" }
+:if ([:len [find name="tellstones.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="tellstones.com" }
+:if ([:len [find name="themageseeker.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="themageseeker.com" }
 :if ([:len [find name="ulol.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="ulol.com" }
+:if ([:len [find name="valorantesports.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="valorantesports.com" }
+:if ([:len [find name="wildriftesports.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" match-subdomain=yes type=FWD name="wildriftesports.com" }
 :if ([:len [find name="lolstatic-a.akamaihd.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" type=FWD name="lolstatic-a.akamaihd.net" }
+:if ([:len [find name="riotgamespatcher-a.akamaihd.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="riot" type=FWD name="riotgamespatcher-a.akamaihd.net" }
