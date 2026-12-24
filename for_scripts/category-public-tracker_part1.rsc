@@ -87,6 +87,9 @@
 :if ([:len [find name="bttracker.debian.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="bttracker.debian.org" }
 :if ([:len [find name="data-bg.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="data-bg.net" }
 :if ([:len [find name="dht.bt251.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="dht.bt251.com" }
+:if ([:len [find name="dht.ftorrent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="dht.ftorrent.com" }
+:if ([:len [find name="dht.libtorrent.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="dht.libtorrent.org" }
+:if ([:len [find name="dht.transmissionbt.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="dht.transmissionbt.com" }
 :if ([:len [find name="evan.im"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="evan.im" }
 :if ([:len [find name="exodus.desync.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="exodus.desync.com" }
 :if ([:len [find name="glotorrents.pw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="glotorrents.pw" }
@@ -118,6 +121,9 @@
 :if ([:len [find name="retracker.spark-rostov.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="retracker.spark-rostov.ru" }
 :if ([:len [find name="retracker.x2k.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="retracker.x2k.ru" }
 :if ([:len [find name="retracker01-msk-virt.corbina.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="retracker01-msk-virt.corbina.net" }
+:if ([:len [find name="router.bittorrent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="router.bittorrent.com" }
+:if ([:len [find name="router.bt.ouinet.work"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="router.bt.ouinet.work" }
+:if ([:len [find name="router.utorrent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="router.utorrent.com" }
 :if ([:len [find name="seedpeer.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="seedpeer.net" }
 :if ([:len [find name="share.hkg-fansub.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="share.hkg-fansub.info" }
 :if ([:len [find name="su-data.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="su-data.com" }
@@ -145,9 +151,3 @@
 :if ([:len [find name="tracker.23794.top"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.23794.top" }
 :if ([:len [find name="tracker.6ahddutb1ucc3cp.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.6ahddutb1ucc3cp.ru" }
 :if ([:len [find name="tracker.7471.top"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.7471.top" }
-:if ([:len [find name="tracker.aburaya.live"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.aburaya.live" }
-:if ([:len [find name="tracker.ali213.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.ali213.net" }
-:if ([:len [find name="tracker.alt.cx"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.alt.cx" }
-:if ([:len [find name="tracker.anibt.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.anibt.net" }
-:if ([:len [find name="tracker.anonwebz.xyz"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.anonwebz.xyz" }
-:if ([:len [find name="tracker.auctor.tv"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.auctor.tv" }
