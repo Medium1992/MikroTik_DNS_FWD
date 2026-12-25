@@ -121,7 +121,6 @@
 :if ([:len [find name="youkuplay.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="youkuplay.com" }
 :if ([:len [find name="bytedance.map.fastly.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" type=FWD name="bytedance.map.fastly.net" }
 :if ([:len [find name="community.oneplus.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" type=FWD name="community.oneplus.com" }
-:if ([:len [find name="p16-tiktok-dm-sticker-sign-sg.ibyteimg.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" type=FWD name="p16-tiktok-dm-sticker-sign-sg.ibyteimg.com" }
 :if ([:len [find name="p16-tiktokcdn-com.akamaized.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" type=FWD name="p16-tiktokcdn-com.akamaized.net" }
 :if ([:len [find name="roovza-launches.appsflyersdk.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" type=FWD name="roovza-launches.appsflyersdk.com" }
 :if ([:len [find name="roovza.inapps.appsflyersdk.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" type=FWD name="roovza.inapps.appsflyersdk.com" }

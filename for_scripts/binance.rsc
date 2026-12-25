@@ -14,6 +14,7 @@
 :if ([:len [find name="binance.vision"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binance.vision" }
 :if ([:len [find name="binanceapi.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binanceapi.com" }
 :if ([:len [find name="binancecnt.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binancecnt.com" }
+:if ([:len [find name="binancefuture.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binancefuture.com" }
 :if ([:len [find name="binanceru.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binanceru.net" }
 :if ([:len [find name="binancezh.be"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binancezh.be" }
 :if ([:len [find name="binancezh.biz"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="binance" match-subdomain=yes type=FWD name="binancezh.biz" }

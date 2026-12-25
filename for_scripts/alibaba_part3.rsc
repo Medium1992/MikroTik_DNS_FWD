@@ -99,4 +99,3 @@
 :if ([:len [find name="api.alibabacloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alibaba" type=FWD name="api.alibabacloud.com" }
 :if ([:len [find name="cn.alibabacloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alibaba" type=FWD name="cn.alibabacloud.com" }
 :if ([:len [find name="status.alibabacloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alibaba" type=FWD name="status.alibabacloud.com" }
-:if ([:len [find name="ykimg.alicdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="alibaba" type=FWD name="ykimg.alicdn.com" }

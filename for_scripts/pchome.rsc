@@ -13,4 +13,3 @@
 :if ([:len [find name="tagapie.com.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="pchome" match-subdomain=yes type=FWD name="tagapie.com.tw" }
 :if ([:len [find name="toget.com.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="pchome" match-subdomain=yes type=FWD name="toget.com.tw" }
 :if ([:len [find name="ecapi-pchome.cdn.hinet.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="pchome" type=FWD name="ecapi-pchome.cdn.hinet.net" }
-:if ([:len [find name="pchomeonline.com.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="pchome" type=FWD name="pchomeonline.com.tw" }
