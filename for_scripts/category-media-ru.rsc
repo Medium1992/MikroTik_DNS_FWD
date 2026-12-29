@@ -53,6 +53,7 @@
 :if ([:len [find name="kanzlerdaddy.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="kanzlerdaddy.ru" }
 :if ([:len [find name="khangar.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="khangar.net" }
 :if ([:len [find name="ktech.team"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="ktech.team" }
+:if ([:len [find name="mediametrics.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="mediametrics.ru" }
 :if ([:len [find name="noticias-rt.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="noticias-rt.com" }
 :if ([:len [find name="notimundo.press"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="notimundo.press" }
 :if ([:len [find name="oknovrossiu.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-media-ru" match-subdomain=yes type=FWD name="oknovrossiu.ru" }

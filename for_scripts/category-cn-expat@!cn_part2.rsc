@@ -1,6 +1,8 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="icbcindia.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbcindia.com" }
+:if ([:len [find name="icbcit.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbcit.com" }
 :if ([:len [find name="icbclondon.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbclondon.com" }
 :if ([:len [find name="icbcmoscow.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbcmoscow.ru" }
 :if ([:len [find name="icbcmy.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbcmy.com" }

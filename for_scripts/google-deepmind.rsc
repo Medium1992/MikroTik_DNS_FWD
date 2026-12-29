@@ -30,6 +30,7 @@
 :if ([:len [find name="notebooklm.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" match-subdomain=yes type=FWD name="notebooklm.google.com" }
 :if ([:len [find name="opal.google"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" match-subdomain=yes type=FWD name="opal.google" }
 :if ([:len [find name="opal.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" match-subdomain=yes type=FWD name="opal.google.com" }
+:if ([:len [find name="stitch.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" match-subdomain=yes type=FWD name="stitch.google.com" }
 :if ([:len [find name="stitch.withgoogle.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" match-subdomain=yes type=FWD name="stitch.withgoogle.com" }
 :if ([:len [find name="aicode.clients.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="aicode.clients.google.com" }
 :if ([:len [find name="aicode.clients6.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="aicode.clients6.google.com" }
@@ -60,5 +61,6 @@
 :if ([:len [find name="notebooklm.googleapis.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="notebooklm.googleapis.com" }
 :if ([:len [find name="proactivebackend-pa.googleapis.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="proactivebackend-pa.googleapis.com" }
 :if ([:len [find name="robinfrontend-pa.googleapis.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="robinfrontend-pa.googleapis.com" }
+:if ([:len [find name="stitch.googleapis.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="stitch.googleapis.com" }
 :if ([:len [find name="webchannel-alkalimakersuite-pa.clients.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="webchannel-alkalimakersuite-pa.clients.google.com" }
 :if ([:len [find name="webchannel-alkalimakersuite-pa.clients6.google.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="google-deepmind" type=FWD name="webchannel-alkalimakersuite-pa.clients6.google.com" }

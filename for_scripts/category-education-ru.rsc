@@ -10,6 +10,7 @@
 :if ([:len [find name="mel.fm"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="mel.fm" }
 :if ([:len [find name="melfm.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="melfm.ru" }
 :if ([:len [find name="obr03.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="obr03.ru" }
+:if ([:len [find name="omgtu.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="omgtu.ru" }
 :if ([:len [find name="pishi-pravilno.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="pishi-pravilno.ru" }
 :if ([:len [find name="pravilno-pishem.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="pravilno-pishem.ru" }
 :if ([:len [find name="setevoygorodkrasnodar.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-education-ru" match-subdomain=yes type=FWD name="setevoygorodkrasnodar.ru" }

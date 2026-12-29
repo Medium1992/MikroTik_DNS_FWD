@@ -14,8 +14,10 @@
 :if ([:len [find name="metrika.yandex.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="metrika.yandex.com" }
 :if ([:len [find name="metrika.yandex.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="metrika.yandex.net" }
 :if ([:len [find name="metrika.yandex.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="metrika.yandex.ru" }
+:if ([:len [find name="tns-counter.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="tns-counter.ru" }
 :if ([:len [find name="webvisor.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="webvisor.com" }
 :if ([:len [find name="webvisor.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="webvisor.org" }
+:if ([:len [find name="yadro.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="yadro.ru" }
 :if ([:len [find name="yandex-metrica.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="yandex-metrica.ru" }
 :if ([:len [find name="yandexmetrica.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" match-subdomain=yes type=FWD name="yandexmetrica.com" }
 :if ([:len [find name="analytics-stage.wildberries.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-ru@telemetry" type=FWD name="analytics-stage.wildberries.ru" }

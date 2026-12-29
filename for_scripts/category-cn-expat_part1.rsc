@@ -77,7 +77,9 @@
 :if ([:len [find name="ca-east-201.myhuaweicloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="ca-east-201.myhuaweicloud.com" }
 :if ([:len [find name="ca.file.myqcloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="ca.file.myqcloud.com" }
 :if ([:len [find name="capcut.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="capcut.com" }
+:if ([:len [find name="capcutapi.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="capcutapi.com" }
 :if ([:len [find name="capcutcdn-us.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="capcutcdn-us.com" }
+:if ([:len [find name="capcutstatic.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="capcutstatic.com" }
 :if ([:len [find name="ccbseoul.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="ccbseoul.com" }
 :if ([:len [find name="chinatelecomglobal.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="chinatelecomglobal.com" }
 :if ([:len [find name="chinatelecomhk.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="chinatelecomhk.com" }
@@ -149,5 +151,3 @@
 :if ([:len [find name="icbc.de"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="icbc.de" }
 :if ([:len [find name="icbc.eu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="icbc.eu" }
 :if ([:len [find name="icbcasia.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="icbcasia.com" }
-:if ([:len [find name="icbcindia.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="icbcindia.com" }
-:if ([:len [find name="icbcit.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="icbcit.com" }
