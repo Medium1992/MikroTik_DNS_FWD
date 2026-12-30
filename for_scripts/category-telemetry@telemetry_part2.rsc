@@ -1,6 +1,8 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="trackingprd.hwwt8.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" match-subdomain=yes type=FWD name="trackingprd.hwwt8.com" }
+:if ([:len [find name="trackserver.shuxinyc.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" match-subdomain=yes type=FWD name="trackserver.shuxinyc.com" }
 :if ([:len [find name="ulogs.umeng.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" match-subdomain=yes type=FWD name="ulogs.umeng.com" }
 :if ([:len [find name="ulogs.umengcloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" match-subdomain=yes type=FWD name="ulogs.umengcloud.com" }
 :if ([:len [find name="v6-adashx.ut.amap.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" match-subdomain=yes type=FWD name="v6-adashx.ut.amap.com" }
@@ -21,7 +23,6 @@
 :if ([:len [find name="copilot-telemetry-service.githubusercontent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="copilot-telemetry-service.githubusercontent.com" }
 :if ([:len [find name="copilot-telemetry.githubusercontent.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="copilot-telemetry.githubusercontent.com" }
 :if ([:len [find name="crashlyticsreports-pa.googleapis.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="crashlyticsreports-pa.googleapis.com" }
-:if ([:len [find name="dc.applicationinsights.azure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="dc.applicationinsights.azure.com" }
 :if ([:len [find name="dc.services.visualstudio.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="dc.services.visualstudio.com" }
 :if ([:len [find name="disney.my.sentry.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="disney.my.sentry.io" }
 :if ([:len [find name="error-tracking.megamarket.tech"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="error-tracking.megamarket.tech" }
@@ -30,7 +31,6 @@
 :if ([:len [find name="firebaselogging.googleapis.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="firebaselogging.googleapis.com" }
 :if ([:len [find name="incoming-telemetry.thunderbird.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="incoming-telemetry.thunderbird.net" }
 :if ([:len [find name="incoming.telemetry.mozilla.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="incoming.telemetry.mozilla.org" }
-:if ([:len [find name="live.applicationinsights.azure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="live.applicationinsights.azure.com" }
 :if ([:len [find name="log-sdk.gifshow.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="log-sdk.gifshow.com" }
 :if ([:len [find name="log.strm.yandex.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="log.strm.yandex.ru" }
 :if ([:len [find name="log3-applog-hl.fqnovel.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="log3-applog-hl.fqnovel.com" }
@@ -75,6 +75,8 @@
 :if ([:len [find name="stats.rustore.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="stats.rustore.ru" }
 :if ([:len [find name="stats.telega.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="stats.telega.info" }
 :if ([:len [find name="stats.vk-portal.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="stats.vk-portal.net" }
+:if ([:len [find name="stats.wordpress.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="stats.wordpress.com" }
+:if ([:len [find name="stats.wp.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="stats.wp.com" }
 :if ([:len [find name="tracing-http.megamarket.tech"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="tracing-http.megamarket.tech" }
 :if ([:len [find name="update.crashlytics.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="update.crashlytics.com" }
 :if ([:len [find name="web-analytics.wildberries.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-telemetry@telemetry" type=FWD name="web-analytics.wildberries.ru" }

@@ -6,6 +6,7 @@
 :if ([:len [find name="21vbluecloud.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="21vbluecloud.net" }
 :if ([:len [find name="aadrm.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="aadrm.com" }
 :if ([:len [find name="aggresmart.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="aggresmart.com" }
+:if ([:len [find name="applicationinsights.azure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="applicationinsights.azure.com" }
 :if ([:len [find name="azchcdna.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azchcdna.com" }
 :if ([:len [find name="azchcdnb.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azchcdnb.com" }
 :if ([:len [find name="azchcdnc.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azchcdnc.com" }
@@ -45,6 +46,7 @@
 :if ([:len [find name="azurecosmosdb.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azurecosmosdb.com" }
 :if ([:len [find name="azurecosmosdb.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azurecosmosdb.info" }
 :if ([:len [find name="azurecosmosdb.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azurecosmosdb.net" }
+:if ([:len [find name="azurecr.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azurecr.io" }
 :if ([:len [find name="azuredatabricks.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azuredatabricks.net" }
 :if ([:len [find name="azuredevopslaunch.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azuredevopslaunch.com" }
 :if ([:len [find name="azuredigitaltwin.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="azuredigitaltwin.com" }
@@ -73,7 +75,7 @@
 :if ([:len [find name="cosmosdb.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="cosmosdb.net" }
 :if ([:len [find name="devopsms.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="devopsms.com" }
 :if ([:len [find name="gotcosmos.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="gotcosmos.com" }
-:if ([:len [find name="in.applicationinsights.azure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="in.applicationinsights.azure.com" }
+:if ([:len [find name="int-azure-api.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="int-azure-api.net" }
 :if ([:len [find name="management-azure-devices-int.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="management-azure-devices-int.net" }
 :if ([:len [find name="management-azure-devices.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="management-azure-devices.net" }
 :if ([:len [find name="mcchcdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="mcchcdn.com" }
@@ -91,5 +93,3 @@
 :if ([:len [find name="windowsazure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" match-subdomain=yes type=FWD name="windowsazure.com" }
 :if ([:len [find name="azure.microsoft.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" type=FWD name="azure.microsoft.com" }
 :if ([:len [find name="azuremarketplace.microsoft.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" type=FWD name="azuremarketplace.microsoft.com" }
-:if ([:len [find name="dc.applicationinsights.azure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" type=FWD name="dc.applicationinsights.azure.com" }
-:if ([:len [find name="live.applicationinsights.azure.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="azure" type=FWD name="live.applicationinsights.azure.com" }

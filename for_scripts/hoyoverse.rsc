@@ -9,4 +9,5 @@
 :if ([:len [find name="hoyoverse.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hoyoverse" match-subdomain=yes type=FWD name="hoyoverse.com" }
 :if ([:len [find name="log-upload-os.hoyoverse.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hoyoverse" match-subdomain=yes type=FWD name="log-upload-os.hoyoverse.com" }
 :if ([:len [find name="n0vadesktop.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hoyoverse" match-subdomain=yes type=FWD name="n0vadesktop.com" }
+:if ([:len [find name="starrails.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hoyoverse" match-subdomain=yes type=FWD name="starrails.com" }
 :if ([:len [find name="zenlesszonezero.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hoyoverse" match-subdomain=yes type=FWD name="zenlesszonezero.com" }

@@ -1,6 +1,10 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="disney.nl"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disney.nl" }
+:if ([:len [find name="disney.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disney.ru" }
+:if ([:len [find name="disney.se"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disney.se" }
+:if ([:len [find name="disneyaccount.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disneyaccount.com" }
 :if ([:len [find name="disneyadsales.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disneyadsales.com" }
 :if ([:len [find name="disneyanimation.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disneyanimation.com" }
 :if ([:len [find name="disneyarena.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="disneyarena.com" }
@@ -147,7 +151,3 @@
 :if ([:len [find name="forgecdn.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="forgecdn.net" }
 :if ([:len [find name="formula1.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="formula1.com" }
 :if ([:len [find name="forthethrone.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="forthethrone.com" }
-:if ([:len [find name="fortnite-vod.akamaized.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="fortnite-vod.akamaized.net" }
-:if ([:len [find name="fortnite.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="fortnite.com" }
-:if ([:len [find name="forza.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="forza.net" }
-:if ([:len [find name="forzamotorsport.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="forzamotorsport.net" }

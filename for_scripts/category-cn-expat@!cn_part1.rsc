@@ -1,6 +1,9 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="ads-api.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="ads-api.tiktok.com" }
+:if ([:len [find name="ads-sg.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="ads-sg.tiktok.com" }
+:if ([:len [find name="ads.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="ads.tiktok.com" }
 :if ([:len [find name="ae-ad-1.myhuaweicloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="ae-ad-1.myhuaweicloud.com" }
 :if ([:len [find name="ae-rus.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="ae-rus.net" }
 :if ([:len [find name="aedns.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="aedns.ru" }
@@ -27,6 +30,7 @@
 :if ([:len [find name="alicloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="alicloud.com" }
 :if ([:len [find name="aliexpress.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="aliexpress.ru" }
 :if ([:len [find name="alipaymo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="alipaymo.com" }
+:if ([:len [find name="analytics-sg.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="analytics-sg.tiktok.com" }
 :if ([:len [find name="analytics.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="analytics.tiktok.com" }
 :if ([:len [find name="anker-in.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="anker-in.com" }
 :if ([:len [find name="anker.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="anker.com" }
@@ -147,7 +151,3 @@
 :if ([:len [find name="icbc.be"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbc.be" }
 :if ([:len [find name="icbc.co.jp"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbc.co.jp" }
 :if ([:len [find name="icbc.co.nl"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbc.co.nl" }
-:if ([:len [find name="icbc.com.mo"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbc.com.mo" }
-:if ([:len [find name="icbc.de"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbc.de" }
-:if ([:len [find name="icbc.eu"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbc.eu" }
-:if ([:len [find name="icbcasia.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat@!cn" match-subdomain=yes type=FWD name="icbcasia.com" }

@@ -11,3 +11,5 @@
 :if ([:len [find name="wp-themes.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="wordpress" match-subdomain=yes type=FWD name="wp-themes.com" }
 :if ([:len [find name="wp.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="wordpress" match-subdomain=yes type=FWD name="wp.com" }
 :if ([:len [find name="wpvip.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="wordpress" match-subdomain=yes type=FWD name="wpvip.com" }
+:if ([:len [find name="stats.wordpress.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="wordpress" type=FWD name="stats.wordpress.com" }
+:if ([:len [find name="stats.wp.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="wordpress" type=FWD name="stats.wp.com" }

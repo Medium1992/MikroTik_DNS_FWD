@@ -1,6 +1,10 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="premier.one"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="premier.one" }
+:if ([:len [find name="priconne-redive.jp"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="priconne-redive.jp" }
+:if ([:len [find name="prime-video.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="prime-video.com" }
+:if ([:len [find name="primevideo.cc"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="primevideo.cc" }
 :if ([:len [find name="primevideo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="primevideo.com" }
 :if ([:len [find name="primevideo.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="primevideo.info" }
 :if ([:len [find name="primevideo.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="primevideo.org" }
@@ -147,7 +151,3 @@
 :if ([:len [find name="snk-corp.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snk-corp.info" }
 :if ([:len [find name="snkesports.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snkesports.com" }
 :if ([:len [find name="snkplaymore.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snkplaymore.info" }
-:if ([:len [find name="snmc.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snmc.io" }
-:if ([:len [find name="snowmiku.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snowmiku.com" }
-:if ([:len [find name="solidstate.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="solidstate.com" }
-:if ([:len [find name="sonematic.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="sonematic.net" }

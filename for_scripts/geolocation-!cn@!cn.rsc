@@ -1,10 +1,14 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="ads-api.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="ads-api.tiktok.com" }
+:if ([:len [find name="ads-sg.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="ads-sg.tiktok.com" }
+:if ([:len [find name="ads.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="ads.tiktok.com" }
 :if ([:len [find name="alibabacloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="alibabacloud.com" }
 :if ([:len [find name="alibabacloud.com.tw"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="alibabacloud.com.tw" }
 :if ([:len [find name="alibabacloudsso.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="alibabacloudsso.com" }
 :if ([:len [find name="alicloud.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="alicloud.com" }
+:if ([:len [find name="analytics-sg.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="analytics-sg.tiktok.com" }
 :if ([:len [find name="analytics.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="analytics.tiktok.com" }
 :if ([:len [find name="bytedapm.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="bytedapm.com" }
 :if ([:len [find name="cici.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="geolocation-!cn@!cn" match-subdomain=yes type=FWD name="cici.com" }

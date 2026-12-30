@@ -29,4 +29,5 @@
 :if ([:len [find name="vine.co"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="x" match-subdomain=yes type=FWD name="vine.co" }
 :if ([:len [find name="x.ai"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="x" match-subdomain=yes type=FWD name="x.ai" }
 :if ([:len [find name="x.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="x" match-subdomain=yes type=FWD name="x.com" }
+:if ([:len [find name="ads-api.twitter.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="x" type=FWD name="ads-api.twitter.com" }
 :if ([:len [find name="o30969.ingest.us.sentry.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="x" type=FWD name="o30969.ingest.us.sentry.io" }

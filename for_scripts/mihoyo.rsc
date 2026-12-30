@@ -22,6 +22,7 @@
 :if ([:len [find name="mihoyomall.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="mihoyomall.com" }
 :if ([:len [find name="miyoushe.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="miyoushe.com" }
 :if ([:len [find name="n0vadesktop.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="n0vadesktop.com" }
+:if ([:len [find name="starrails.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="starrails.com" }
 :if ([:len [find name="themisweeps.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="themisweeps.com" }
 :if ([:len [find name="yuanshen.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="yuanshen.com" }
 :if ([:len [find name="zenlesszonezero.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="mihoyo" match-subdomain=yes type=FWD name="zenlesszonezero.com" }

@@ -46,3 +46,4 @@
 :if ([:len [find name="max.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hbo" match-subdomain=yes type=FWD name="max.com" }
 :if ([:len [find name="maxgo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hbo" match-subdomain=yes type=FWD name="maxgo.com" }
 :if ([:len [find name="redbyhbo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hbo" match-subdomain=yes type=FWD name="redbyhbo.com" }
+:if ([:len [find name="d1mgq2hv32qvw2.cloudfront.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="hbo" type=FWD name="d1mgq2hv32qvw2.cloudfront.net" }

@@ -2,7 +2,9 @@
 :global ForwardTo
 /ip dns static
 :if ([:len [find name="ad.toutiao.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="ad.toutiao.com" }
-:if ([:len [find name="analytics.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="analytics.tiktok.com" }
+:if ([:len [find name="ads-api.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="ads-api.tiktok.com" }
+:if ([:len [find name="ads-sg.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="ads-sg.tiktok.com" }
+:if ([:len [find name="ads.tiktok.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="ads.tiktok.com" }
 :if ([:len [find name="bds.snssdk.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="bds.snssdk.com" }
 :if ([:len [find name="byteadverts.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="byteadverts.com" }
 :if ([:len [find name="csjplatform.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="bytedance@ads" match-subdomain=yes type=FWD name="csjplatform.com" }
