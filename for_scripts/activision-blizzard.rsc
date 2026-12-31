@@ -9,6 +9,7 @@
 :if ([:len [find name="blizzard.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="blizzard.com" }
 :if ([:len [find name="blizzardgearstore.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="blizzardgearstore.com" }
 :if ([:len [find name="blz-contentstack.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="blz-contentstack.com" }
+:if ([:len [find name="blzstatic.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="blzstatic.com" }
 :if ([:len [find name="callofduty.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="callofduty.com" }
 :if ([:len [find name="callofdutyendowment.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="callofdutyendowment.com" }
 :if ([:len [find name="callofdutyendowment.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="activision-blizzard" match-subdomain=yes type=FWD name="callofdutyendowment.org" }

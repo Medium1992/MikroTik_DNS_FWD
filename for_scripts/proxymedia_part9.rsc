@@ -1,6 +1,7 @@
 :global AddressList
 :global ForwardTo
 /ip dns static
+:if ([:len [find name="snkplaymore.info"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snkplaymore.info" }
 :if ([:len [find name="snmc.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snmc.io" }
 :if ([:len [find name="snowmiku.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="snowmiku.com" }
 :if ([:len [find name="solidstate.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="solidstate.com" }
@@ -150,4 +151,3 @@
 :if ([:len [find name="tiktokcdn-eu.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="tiktokcdn-eu.com" }
 :if ([:len [find name="tiktokcdn-us.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="tiktokcdn-us.com" }
 :if ([:len [find name="tiktokcdn-us.com.edgesuite.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="tiktokcdn-us.com.edgesuite.net" }
-:if ([:len [find name="tiktokcdn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxymedia" match-subdomain=yes type=FWD name="tiktokcdn.com" }

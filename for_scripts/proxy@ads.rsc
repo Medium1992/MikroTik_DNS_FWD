@@ -6,6 +6,7 @@
 :if ([:len [find name="admob-cn.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="admob-cn.com" }
 :if ([:len [find name="admob.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="admob.com" }
 :if ([:len [find name="ads.youtube.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="ads.youtube.com" }
+:if ([:len [find name="adsbygoogle.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="adsbygoogle.com" }
 :if ([:len [find name="adsense.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="adsense.com" }
 :if ([:len [find name="adsensecustomsearchads.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="adsensecustomsearchads.com" }
 :if ([:len [find name="adsenseformobileapps.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="proxy@ads" match-subdomain=yes type=FWD name="adsenseformobileapps.com" }

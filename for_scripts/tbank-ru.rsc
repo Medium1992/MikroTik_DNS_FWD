@@ -101,6 +101,7 @@
 :if ([:len [find name="tmiaf.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tmiaf.ru" }
 :if ([:len [find name="tpension.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tpension.ru" }
 :if ([:len [find name="travel-tec.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="travel-tec.ru" }
+:if ([:len [find name="tt.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="tt.ru" }
 :if ([:len [find name="unidraw.io"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="unidraw.io" }
 :if ([:len [find name="xn----7sbhmncai5a0arm7c1e.xn--p1ai"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="xn----7sbhmncai5a0arm7c1e.xn--p1ai" }
 :if ([:len [find name="xn----8sbkfzespdwig.xn--p1ai"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="tbank-ru" match-subdomain=yes type=FWD name="xn----8sbkfzespdwig.xn--p1ai" }
