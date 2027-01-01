@@ -8,6 +8,7 @@
 :if ([:len [find name="biz.weibo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="biz.weibo.com" }
 :if ([:len [find name="click.uve.weibo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="click.uve.weibo.com" }
 :if ([:len [find name="hk.weibo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="hk.weibo.com" }
+:if ([:len [find name="hstong.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="hstong.com" }
 :if ([:len [find name="my.weibo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="my.weibo.com" }
 :if ([:len [find name="overseas.weibo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="overseas.weibo.com" }
 :if ([:len [find name="sg.weibo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="sina" match-subdomain=yes type=FWD name="sg.weibo.com" }

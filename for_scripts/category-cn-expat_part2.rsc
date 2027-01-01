@@ -123,6 +123,7 @@
 :if ([:len [find name="webnovel.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="webnovel.com" }
 :if ([:len [find name="wetv.vip"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="wetv.vip" }
 :if ([:len [find name="wetvinfo.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="wetvinfo.com" }
+:if ([:len [find name="xiaomiauto.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="xiaomiauto.com" }
 :if ([:len [find name="youku.tv"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="youku.tv" }
 :if ([:len [find name="youkuplay.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" match-subdomain=yes type=FWD name="youkuplay.com" }
 :if ([:len [find name="bytedance.map.fastly.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-cn-expat" type=FWD name="bytedance.map.fastly.net" }
