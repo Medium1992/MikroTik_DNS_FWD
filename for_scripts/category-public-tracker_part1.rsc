@@ -38,6 +38,7 @@
 :if ([:len [find name="nyaatracker.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="nyaatracker.com" }
 :if ([:len [find name="ohys.net"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="ohys.net" }
 :if ([:len [find name="ololosh.space"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="ololosh.space" }
+:if ([:len [find name="opentor.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="opentor.org" }
 :if ([:len [find name="opentracker.xyz"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="opentracker.xyz" }
 :if ([:len [find name="opentrackr.org"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="opentrackr.org" }
 :if ([:len [find name="peckservers.com"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" match-subdomain=yes type=FWD name="peckservers.com" }
@@ -150,4 +151,3 @@
 :if ([:len [find name="track3r.site"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="track3r.site" }
 :if ([:len [find name="tracker.23794.top"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.23794.top" }
 :if ([:len [find name="tracker.6ahddutb1ucc3cp.ru"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.6ahddutb1ucc3cp.ru" }
-:if ([:len [find name="tracker.7471.top"]] = 0) do={ add address-list=$AddressList forward-to=$ForwardTo comment="category-public-tracker" type=FWD name="tracker.7471.top" }
